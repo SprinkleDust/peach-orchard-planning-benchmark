@@ -1,0 +1,11 @@
+{
+  "reference": "Camera-only RGB-D odometry from the supplementary orchard recording",
+  "duration_s": 51.19553303718567,
+  "matched_poses": 129,
+  "alignment": "independent rigid 3D alignment of each estimate directly to RGB-D, without scale correction",
+  "metric": "evo APE translation part in meters",
+  "colorbar_limits_m": [
+    0,
+    0.6
+  ]
+}

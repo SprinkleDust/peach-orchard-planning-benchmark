@@ -1,0 +1,28 @@
+width_m,task,joint_successes,planner,length_m_median,cost_s_median
+1.2,one_transition,28,A*,15.272792,40.057973
+1.2,one_transition,28,IFS-A*,15.141952,36.592704
+1.2,one_transition,28,RRT* variant,15.500473,41.098156
+1.2,same_corridor,30,A*,7.500000,15.000000
+1.2,same_corridor,30,IFS-A*,7.500000,15.000000
+1.2,same_corridor,30,RRT* variant,7.509543,17.667888
+1.2,two_transitions,1,A*,30.428427,83.052429
+1.2,two_transitions,1,IFS-A*,30.103143,74.423342
+1.2,two_transitions,1,RRT* variant,30.740783,81.102934
+1.6,one_transition,30,A*,15.521320,43.725826
+1.6,one_transition,30,IFS-A*,15.167936,36.547036
+1.6,one_transition,30,RRT* variant,15.580787,43.047426
+1.6,same_corridor,30,A*,7.500000,15.000000
+1.6,same_corridor,30,IFS-A*,7.500000,15.000000
+1.6,same_corridor,30,RRT* variant,7.567346,19.262834
+1.6,two_transitions,27,A*,30.842641,88.637050
+1.6,two_transitions,27,IFS-A*,30.349325,74.850560
+1.6,two_transitions,27,RRT* variant,30.882783,85.823000
+2.4,one_transition,30,A*,16.018377,57.403124
+2.4,one_transition,30,IFS-A*,15.315832,36.650432
+2.4,one_transition,30,RRT* variant,16.234368,45.066156
+2.4,same_corridor,30,A*,7.500000,15.000000
+2.4,same_corridor,30,IFS-A*,7.500000,15.000000
+2.4,same_corridor,30,RRT* variant,7.859251,20.729376
+2.4,two_transitions,30,A*,31.671068,102.977090
+2.4,two_transitions,30,IFS-A*,30.756345,75.471101
+2.4,two_transitions,30,RRT* variant,31.632288,88.358375
